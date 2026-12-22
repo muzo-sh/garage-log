@@ -3,7 +3,7 @@
 A small Java console app for keeping track of a car: fuel fill-ups, services, reminders, and a few
 OBD-II tools (coolant temperature in °C with colour zones, and step-by-step help for common fault codes).
 
-**Status:** v0.1, a learning project. Built while learning Java, with AI assistance (Claude).
+**Status:** v0.1, a learning project. Built while learning Java.
 Every file is explained in [WALKTHROUGH.md](WALKTHROUGH.md) so I can say what each part does and why.
 
 ## What it does
